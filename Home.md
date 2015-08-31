@@ -15,7 +15,7 @@ Critical features include, but are not limited to :
 * Many levels of design and coding (kernel, drivers, libraries, simulation, behaviors, dynamic system, interaction with environment).
 
 Practionners in robotics and related fields are not always (or always not) good at coding. 
-Many theoretical and technical skills are involved, such as : 
+Many other theoretical and technical skills are involved, such as : 
 * Behavioral brain modeling
 * Experimental psychology 
 * Automatic control
