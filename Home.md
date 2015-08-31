@@ -40,7 +40,7 @@ For this reason, we (A.Blanchard & J.Fellus) believe that academic research and 
 
 These are very general (and misty) motivations. Concretely, we claim that such a virtous loop can't be obtained without a *common software tool*.  By common software tool, we mean : 
 * A common *modeling paradigm* through a Integrated Development Environment (IDE)
-* A common *descriptive formalism* through a normalized Technical Documentation Repository (TDR)
+* A common *descriptive formalism* through a normalized Technical Documentation Repository (TDR), made of scientific articles, internal technical reports, but NOT code documentation. It should be handled by most people _interested in understanding what is going on, but not necessarily contributing to it_.
 * A common *implementation framework* allowing anyone to contribute new functionnalities and create a whole system out of them in his favorite programming language. 
 * A common *behavioral evaluation protocol* through a well-defined experimental methodology that suits both academic practices and industrials requirements.
 
