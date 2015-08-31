@@ -33,7 +33,9 @@ In most of these fields, researchers shouldn't have to write native code to buil
 In industrial areas, people are interested in robust behavior and strong stability guarantees. This requirement often contradicts the idea of emergent, complex, and autonomous behavior preached by most developmental robotics researchers. However, emergent and autonomous behaviors offer a fantastic added value to next generation industrial applications. 
 
 For this reason, we (A.Blanchard & J.Fellus) believe that academic research and robotics industry should maintain a permanent innovation network, so that : 
+
 1. Researchers propose novel models with strong theoretical fundations to the industry. This way, novelty is smoothly turned into innovative products and services.
+
 2. Industrials stabilise and optimize the models, integrating the end-user's feedback. Together with the precious data collected from a real user world, the fine-tuned models can then be used by the researchers to assess the validity of desired behaviors, make finer theoretical predictions and can serve as stabilized tools to build new models from. 
 
 These are very general (and misty) motivations. Concretely, we claim that such a virtous loop can't be obtained without a *common software tool*.  By common software tool, we mean : 
