@@ -38,7 +38,7 @@ In industrial areas, people are interested in robust behavior and strong stabili
 
 For this reason, we (A.Blanchard & J.Fellus) believe that academic research and robotics industry should maintain a permanent innovation network, so that : 
 
-1. Researchers propose novel models with strong theoretical fundations to the industry. This way, novelty is smoothly turned into innovative products and services.
+1. Researchers propose novel models with strong theoretical foundations to the industry. This way, novelty is smoothly turned into innovative products and services.
 
 2. Industrials stabilise and optimize the models, integrating the end-user's feedback. Together with the precious data collected from a real user world, the fine-tuned models can then be used by the researchers to assess the validity of desired behaviors, make finer theoretical predictions and can serve as stabilized tools to build new models from. 
 
