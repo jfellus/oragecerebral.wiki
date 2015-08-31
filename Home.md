@@ -11,7 +11,7 @@ Critical features include, but are not limited to :
 * Sensorimotor loops
 * Non-stationary learning
 * Multimodality
-* Heterogeneous hardware architecture (controlers, CPU, GPU, FPGA, ADC/DAC, ...)
+* Heterogeneous hardware architecture (controlers, CPU, GPU, FPGA, sensors, motors, ...)
 * Many levels of design and coding (kernel, drivers, libraries, simulation, behaviors, dynamic system, interaction with environment).
 
 Practionners in robotics and related fields are not always (or always not) good at coding. 
