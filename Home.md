@@ -3,7 +3,9 @@ A.Blanchard & J.Fellus
 ***
 
 
-
+[Motivations](Motivations)
+[Formal Objectives](Formal_Objectives)
+[Modeling Paradigm](Formal_Objectives)
 
 
 
@@ -13,7 +15,6 @@ A.Blanchard & J.Fellus
 # Schedule
 
 # Caveats & Shortcomings
-
 
 
 
