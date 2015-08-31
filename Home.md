@@ -7,7 +7,7 @@ A.Blanchard & J.Fellus
 Modeling, describing and coding complex autonomous robot behaviors is a non-trivial task that requires dedicated software.
 Critical features include, but are not limited to : 
 * Real-time data processing flow
-* Concurrent computational processes with synchronous/asynchronous data exchanges 
+* Concurrent processes with synchronous/asynchronous data exchanges 
 * Sensorimotor loops
 * Non-stationary learning
 * Multimodality
