@@ -69,6 +69,16 @@ Feel free to contribute to the debate !
 
 # Formal Objectives
 
+The four above-described pillars (modeling paradigm, descriptive formalism, implementation framework and evaluation protocol) are developped in the following main objectives : 
+
+## Modeling paradigm
+
+## Descriptive formalism
+
+## Implementation framework
+
+## Evaluation protocol
+
 
 # Schedule
 
