@@ -3,18 +3,17 @@ A.Blanchard & J.Fellus
 ***
 
 
-[Motivations](Motivations)
-[Formal Objectives](Formal_Objectives)
-[Modeling Paradigm](Formal_Objectives)
+##[Motivations](Motivations)
+##[Formal Objectives](Formal-Objectives)
+###[Modeling Paradigm](Formal-Objectives)
+###[Descriptive Formalism](Formal-Objectives)
+###[Implementation framework](Formal-Objectives)
+###[Evaluation protocol](Formal-Objectives)
 
 
+## [Schedule](Schedule)
 
-
-
-
-# Schedule
-
-# Caveats & Shortcomings
+## [Caveats & Shortcomings](Caveats-&-Shortcomings)
 
 
 
