@@ -42,7 +42,7 @@ For this reason, we (A.Blanchard & J.Fellus) believe that academic research and 
 
 ## Four pillars
 
-![the project's four pillars](https://github.com/jfellus/oragecerebral/wiki/pillars.svg)
+![the project's four pillars](pillars.jpg)
 
 These are very general (and misty) motivations. Concretely, we claim that such a virtous loop can't be obtained without a *common software tool*.  By common software tool, we mean : 
 * A common *modeling paradigm* through a Integrated Development Environment (IDE)
