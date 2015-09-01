@@ -74,6 +74,16 @@ Two process can communicate through asynchronous links.
 
 
 
+> * Procedural link 
+>      Sequential breadth-first compilation (PGCC)
+>      Fully optimized (via GCC : vectorisation, derecursion, register variables, template simplifications ...)
+> * Asynchronous link
+>      Independent processes with shared memory segments 
+>      Double/Triple buffering
+> * Synchronous link
+>      Distinct processes with FIFO clock synchronisation and shared memory segments
+
+
 #### Integrated development environment (IDE)
 
 
