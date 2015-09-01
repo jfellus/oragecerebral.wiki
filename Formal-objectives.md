@@ -21,14 +21,14 @@ This implies the following
 A classical program can be represented by a call graph where modules are functions and links represent data pushed on the stack. In this classical framework, modules are nested structures, namely, each function is itself defined by a call graph of functions. 
 
 
-> *Definition 1* : A *function* is simply a mapping of some input to some output with fixed number and type (prototypes). 
+> *Definition 1* : A *function* is a mapping of some inputs to some outputs with fixed IO number and types (prototype). 
 
 Leaf modules are restricted to the instruction set of the machine (usually a very limited set of atomic operations). Instruction sets are rigorously designed to respect Turing completeness, that is, any decidable problem can be solved by some program solely made of these instructions. 
 Programs are executed by propagating data through the graph in a sequential breadth-first manner. This requires any entry point that triggers the first function call (`main()`). _Sensu stricto_, programs doesn't encompass concurrency, parallelism and asynchronous relationships between functions. 
 
 The imperative notion of "function" is in contrast with the mathematical concept of "function" that doesn't define a specific scheduling : we only known that computing the outputs requires the inputs to be already defined. In a mathematical functional graph, links thus carry *dependency* relations, which is far more general than *dataflow* relations. The notion of "process" is thus perfectly separated from the notion of "function", because processes define a specific temporal organisation of several functions. 
 
-# Definition 2 : A process defines a temporal organisation of several functions.
+> Definition 2 : A process defines a temporal organisation of several functions.
 
 In a imperative program, programming conventions implicitly merge these two notions into a "computable" form that can be handled by a Turing machine (see Example 1).
 Because functional dependencies and temporal organisation are deeply intertwined in these procedural languages, designing a multi-process system with many concurrent parts with asynchronous relations is a tedious (if not impossible) task.
