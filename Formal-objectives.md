@@ -42,7 +42,7 @@ Because functional dependencies and temporal organisation are deeply intertwined
 We can thus see the stronger power of the well-separated notions of "function" and "process" in a mathematical framework. 
 
 
-####### The "computation takes time" dilemma 
+###### The "computation takes time" dilemma 
 
 Still, not all mathematical functions are "computable", others are "intractable". To be realizable in a contemporary processor, a function must be transformed into a call graph of atomic processor instructions (an algorithm). However, there is no notion of computation time (or cost) for mathematical functions. It is always assumed that a function is instantaneously computed and is thus time-agnostic. This has a very strong consequence in terms of modeling. 
 
