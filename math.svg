@@ -7,7 +7,6 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="850.23358"
@@ -15,7 +14,7 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.48.4 r9939"
-   sodipodi:docname="Nouveau document 1">
+   sodipodi:docname="math.svg">
   <sodipodi:namedview
      id="base"
      pagecolor="#ffffff"
@@ -23,9 +22,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="280.67506"
-     inkscape:cy="89.071379"
+     inkscape:zoom="0.7"
+     inkscape:cx="215.97871"
+     inkscape:cy="221.64331"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -57,403 +56,137 @@
      inkscape:groupmode="layer"
      inkscape:label="Calque 1"
      transform="translate(-127.7843,-681.50187)">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 401.00395,758.31224 119.00843,0 119.00842,0"
+       id="path4797"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 401.99569,888.62646 124.95885,0 120.00016,0"
+       id="path4799"
+       inkscape:connector-curvature="0" />
+    <path
+       sodipodi:type="arc"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path4017"
+       sodipodi:cx="119.198"
+       sodipodi:cy="70.041679"
+       sodipodi:rx="21.213203"
+       sodipodi:ry="21.213203"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       transform="matrix(1.3884317,0,0,1.3884317,234.39215,664.15406)" />
+    <path
+       transform="matrix(1.3884317,0,0,1.3884317,361.33446,664.15406)"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       sodipodi:ry="21.213203"
+       sodipodi:rx="21.213203"
+       sodipodi:cy="70.041679"
+       sodipodi:cx="119.198"
+       id="path4787"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       sodipodi:type="arc" />
+    <path
+       sodipodi:type="arc"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path4789"
+       sodipodi:cx="119.198"
+       sodipodi:cy="70.041679"
+       sodipodi:rx="21.213203"
+       sodipodi:ry="21.213203"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       transform="matrix(1.3884317,0,0,1.3884317,483.3181,664.15406)" />
+    <path
+       transform="matrix(1.3884317,0,0,1.3884317,234.39215,790.30299)"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       sodipodi:ry="21.213203"
+       sodipodi:rx="21.213203"
+       sodipodi:cy="70.041679"
+       sodipodi:cx="119.198"
+       id="path4791"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       sodipodi:type="arc" />
+    <path
+       sodipodi:type="arc"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="path4793"
+       sodipodi:cx="119.198"
+       sodipodi:cy="70.041679"
+       sodipodi:rx="21.213203"
+       sodipodi:ry="21.213203"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       transform="matrix(1.3884317,0,0,1.3884317,361.33446,790.30299)" />
+    <path
+       transform="matrix(1.3884317,0,0,1.3884317,483.3181,790.30299)"
+       d="m 140.4112,70.041679 a 21.213203,21.213203 0 1 1 -42.426405,0 21.213203,21.213203 0 1 1 42.426405,0 z"
+       sodipodi:ry="21.213203"
+       sodipodi:rx="21.213203"
+       sodipodi:cy="70.041679"
+       sodipodi:cx="119.198"
+       id="path4795"
+       style="color:#000000;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.0999999;stroke-miterlimit:4;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       sodipodi:type="arc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 486.54125,751.61801 11.40498,6.8182 -11.52895,6.69421"
+       id="path4801"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 607.47117,751.55603 11.40498,6.81818 -11.52894,6.69423"
+       id="path4801-9"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 607.84306,881.6719 11.40499,6.81818 -11.52895,6.69423"
+       id="path4801-9-3"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.38843155px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 484.61976,881.79587 11.40497,6.81819 -11.52894,6.69422"
+       id="path4801-9-7"
+       inkscape:connector-curvature="0" />
+    <rect
+       style="color:#000000;fill:none;stroke:#000000;stroke-width:1.38843155;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1.38843164, 5.55372654;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="rect4846"
+       width="369.56607"
+       height="88.359245"
+       x="337.47794"
+       y="720.02753"
+       rx="30.154345"
+       ry="30.154345" />
+    <rect
+       ry="30.154345"
+       rx="30.154345"
+       y="844.98639"
+       x="337.47794"
+       height="88.359245"
+       width="369.56607"
+       id="rect4848"
+       style="color:#000000;fill:none;stroke:#000000;stroke-width:1.38843155;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1.38843164, 5.55372654;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+    <text
+       xml:space="preserve"
+       style="font-size:18.23615456px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Times New Roman;-inkscape-font-specification:Times New Roman"
+       x="364.04395"
+       y="715.36462"
+       id="text4850"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4852"
+         x="364.04395"
+         y="715.36462"
+         style="font-family:Helvetica;-inkscape-font-specification:Helvetica">Process 1</tspan></text>
     <text
        sodipodi:linespacing="125%"
-       id="text2985"
-       y="712.44586"
-       x="127.7843"
-       style="font-size:40px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Times New Roman;-inkscape-font-specification:Times New Roman"
+       id="text4854"
+       y="840.32349"
+       x="364.04395"
+       style="font-size:18.23615456px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Times New Roman;-inkscape-font-specification:Times New Roman"
        xml:space="preserve"><tspan
-         style="font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         y="712.44586"
-         x="127.7843"
-         id="tspan2987"
-         sodipodi:role="line"><tspan
-   id="tspan2999"
-   style="font-weight:bold;fill:#3771c8">int</tspan><tspan
-   id="tspan3019"
-   style="font-style:italic;font-weight:normal;font-family:Liberation Mono;-inkscape-font-specification:Liberation Mono Bold"> x</tspan> = 1;</tspan><tspan
-         style="font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         id="tspan2997"
-         y="762.44586"
-         x="127.7843"
-         sodipodi:role="line"><tspan
-   id="tspan3003"
-   style="font-weight:bold;fill:#3771c8">int</tspan><tspan
-   id="tspan3047"
-   style="font-style:italic"> y</tspan> = 0;</tspan><tspan
-         style="font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         id="tspan2993"
-         y="812.44586"
-         x="127.7843"
-         sodipodi:role="line"><tspan
-   id="tspan3005"
-   style="font-weight:bold;fill:#3771c8">for</tspan>(;;) <tspan
-   id="tspan3007"
-   style="fill:#808000">{</tspan></tspan><tspan
-         style="font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         id="tspan2991"
-         y="862.44586"
-         x="127.7843"
-         sodipodi:role="line"><tspan
-   id="tspan3049"
-   style="font-style:italic">     x</tspan>*=10;</tspan><tspan
-         style="font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         id="tspan2995"
-         y="912.44586"
-         x="127.7843"
-         sodipodi:role="line"><tspan
-   id="tspan3051"
-   style="font-style:italic">     y</tspan>+=<tspan
-   id="tspan3053"
-   style="font-style:italic">x</tspan>; </tspan><tspan
-         style="fill:#808000;font-family:Liberation mono;-inkscape-font-specification:Liberation mono"
-         id="tspan2989"
-         y="962.44586"
-         x="127.7843"
-         sodipodi:role="line">}</tspan></text>
-    <g
-       id="g3586"
-       transform="matrix(5.2208558,0,0,5.2208558,184.90724,398.5464)">
-      <g
-         transform="translate(0,-2.1428571)"
-         title="$x_0=1$"
-         style="fill:#000000"
-         id="equation_00">
-        <defs
-           id="defs3135">
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_00_00"
-             d="M 3.34,-3.02 C 3.4,-3.28 3.63,-4.2 4.33,-4.2 c 0.05,0 0.29,0 0.5,0.13 -0.28,0.05 -0.48,0.3 -0.48,0.54 0,0.16 0.11,0.35 0.38,0.35 0.22,0 0.54,-0.18 0.54,-0.58 0,-0.52 -0.59,-0.66 -0.93,-0.66 -0.58,0 -0.93,0.53 -1.05,0.76 -0.25,-0.66 -0.79,-0.76 -1.08,-0.76 -1.04,0 -1.61,1.29 -1.61,1.54 0,0.1 0.1,0.1 0.12,0.1 0.08,0 0.11,-0.02 0.13,-0.11 0.34,-1.06 1,-1.31 1.34,-1.31 0.19,0 0.54,0.09 0.54,0.67 0,0.31 -0.17,0.98 -0.54,2.38 -0.16,0.62 -0.51,1.04 -0.95,1.04 -0.06,0 -0.29,0 -0.5,-0.13 0.25,-0.05 0.47,-0.26 0.47,-0.54 0,-0.27 -0.22,-0.35 -0.37,-0.35 -0.3,0 -0.55,0.26 -0.55,0.58 0,0.46 0.5,0.66 0.94,0.66 0.66,0 1.02,-0.7 1.05,-0.76 0.12,0.37 0.48,0.76 1.08,0.76 1.03,0 1.6,-1.29 1.6,-1.54 0,-0.1 -0.09,-0.1 -0.12,-0.1 -0.09,0 -0.11,0.04 -0.13,0.11 -0.33,1.07 -1.01,1.31 -1.33,1.31 -0.39,0 -0.55,-0.32 -0.55,-0.66 0,-0.22 0.06,-0.44 0.17,-0.88 l 0.34,-1.37 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_00_01"
-             d="m 3.612,-2.233 c 0,-0.77 -0.091,-1.323 -0.413,-1.813 -0.217,-0.322 -0.651,-0.602 -1.211,-0.602 -1.624,0 -1.624,1.911 -1.624,2.415 0,0.504 0,2.373 1.624,2.373 1.624,0 1.624,-1.869 1.624,-2.373 z m -1.624,2.177 c -0.322,0 -0.749,-0.189 -0.889,-0.763 -0.098,-0.413 -0.098,-0.987 -0.098,-1.505 0,-0.511 0,-1.043 0.105,-1.428 0.147,-0.553 0.595,-0.7 0.882,-0.7 0.378,0 0.742,0.231 0.868,0.637 0.112,0.378 0.119,0.882 0.119,1.491 0,0.518 0,1.036 -0.091,1.477 -0.14,0.637 -0.616,0.791 -0.896,0.791 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_00_02"
-             d="m 2.94,-6.4 c 0,-0.24 0,-0.26 -0.23,-0.26 -0.62,0.64 -1.5,0.64 -1.82,0.64 v 0.31 c 0.2,0 0.79,0 1.31,-0.26 v 5.18 c 0,0.36 -0.03,0.48 -0.93,0.48 H 0.95 V 0 c 0.35,-0.03 1.22,-0.03 1.62,-0.03 0.4,0 1.27,0 1.62,0.03 V -0.31 H 3.87 c -0.9,0 -0.93,-0.11 -0.93,-0.48 V -6.4 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_00_03"
-             d="m 6.87,-3.27 c 0.15,0 0.34,0 0.34,-0.2 0,-0.2 -0.19,-0.2 -0.33,-0.2 H 0.89 c -0.14,0 -0.33,0 -0.33,0.2 0,0.2 0.19,0.2 0.34,0.2 h 5.97 z m 0.01,1.94 c 0.14,0 0.33,0 0.33,-0.2 0,-0.2 -0.19,-0.2 -0.34,-0.2 H 0.9 c -0.15,0 -0.34,0 -0.34,0.2 0,0.2 0.19,0.2 0.33,0.2 h 5.99 z" />
-        </defs>
-        <g
-           id="equation_00_g">
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3142"
-             y="63"
-             xlink:href="#equation_00_00"
-             x="77" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3144"
-             y="64.5"
-             xlink:href="#equation_00_01"
-             x="82.715302" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3146"
-             y="63"
-             xlink:href="#equation_00_03"
-             x="89.979103" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3148"
-             y="63"
-             xlink:href="#equation_00_02"
-             x="100.535" />
-        </g>
-      </g>
-      <g
-         transform="translate(0,9.4642857)"
-         id="equation_01"
-         style="fill:#000000"
-         title="$y_0=0$">
-        <defs
-           id="defs3213">
-          <path
-             inkscape:connector-curvature="0"
-             d="M 4.86,-3.81 C 4.9,-3.95 4.9,-3.97 4.9,-4.04 c 0,-0.18 -0.14,-0.27 -0.29,-0.27 -0.1,0 -0.26,0.06 -0.35,0.21 -0.02,0.05 -0.1,0.36 -0.14,0.54 -0.07,0.26 -0.14,0.53 -0.2,0.8 l -0.45,1.8 C 3.43,-0.81 3,-0.11 2.34,-0.11 c -0.51,0 -0.62,-0.44 -0.62,-0.81 0,-0.46 0.17,-1.08 0.51,-1.96 0.16,-0.41 0.2,-0.52 0.2,-0.72 0,-0.45 -0.32,-0.82 -0.82,-0.82 -0.95,0 -1.32,1.45 -1.32,1.54 0,0.1 0.1,0.1 0.12,0.1 0.1,0 0.11,-0.02 0.16,-0.18 0.27,-0.94 0.67,-1.24 1.01,-1.24 0.08,0 0.25,0 0.25,0.32 0,0.25 -0.1,0.51 -0.17,0.7 -0.4,1.06 -0.58,1.63 -0.58,2.1 0,0.89 0.63,1.19 1.22,1.19 0.39,0 0.73,-0.17 1.01,-0.45 C 3.18,0.18 3.06,0.67 2.66,1.2 2.4,1.54 2.02,1.83 1.56,1.83 1.42,1.83 0.97,1.8 0.8,1.41 c 0.16,0 0.29,0 0.43,-0.12 C 1.33,1.2 1.43,1.07 1.43,0.88 1.43,0.57 1.16,0.53 1.06,0.53 0.83,0.53 0.5,0.69 0.5,1.18 c 0,0.5 0.44,0.87 1.06,0.87 1.03,0 2.06,-0.91 2.34,-2.04 l 0.96,-3.82 z"
-             id="equation_01_00" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 3.612,-2.233 c 0,-0.77 -0.091,-1.323 -0.413,-1.813 -0.217,-0.322 -0.651,-0.602 -1.211,-0.602 -1.624,0 -1.624,1.911 -1.624,2.415 0,0.504 0,2.373 1.624,2.373 1.624,0 1.624,-1.869 1.624,-2.373 z m -1.624,2.177 c -0.322,0 -0.749,-0.189 -0.889,-0.763 -0.098,-0.413 -0.098,-0.987 -0.098,-1.505 0,-0.511 0,-1.043 0.105,-1.428 0.147,-0.553 0.595,-0.7 0.882,-0.7 0.378,0 0.742,0.231 0.868,0.637 0.112,0.378 0.119,0.882 0.119,1.491 0,0.518 0,1.036 -0.091,1.477 -0.14,0.637 -0.616,0.791 -0.896,0.791 z"
-             id="equation_01_01" />
-          <path
-             inkscape:connector-curvature="0"
-             d="M 4.6,-3.2 C 4.6,-4 4.55,-4.8 4.2,-5.54 3.74,-6.5 2.92,-6.66 2.5,-6.66 1.9,-6.66 1.17,-6.4 0.76,-5.47 0.44,-4.78 0.39,-4 0.39,-3.2 c 0,0.75 0.04,1.65 0.45,2.41 C 1.27,0.02 2,0.22 2.49,0.22 3.03,0.22 3.79,0.01 4.23,-0.94 4.55,-1.63 4.6,-2.41 4.6,-3.2 z M 2.49,0 C 2.1,0 1.51,-0.25 1.33,-1.21 1.22,-1.81 1.22,-2.73 1.22,-3.32 c 0,-0.64 0,-1.3 0.08,-1.84 0.19,-1.19 0.94,-1.28 1.19,-1.28 0.33,0 0.99,0.18 1.18,1.17 0.1,0.56 0.1,1.32 0.1,1.95 0,0.75 0,1.43 -0.11,2.07 C 3.51,-0.3 2.94,0 2.49,0 z"
-             id="equation_01_02" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 6.87,-3.27 c 0.15,0 0.34,0 0.34,-0.2 0,-0.2 -0.19,-0.2 -0.33,-0.2 H 0.89 c -0.14,0 -0.33,0 -0.33,0.2 0,0.2 0.19,0.2 0.34,0.2 h 5.97 z m 0.01,1.94 c 0.14,0 0.33,0 0.33,-0.2 0,-0.2 -0.19,-0.2 -0.34,-0.2 H 0.9 c -0.15,0 -0.34,0 -0.34,0.2 0,0.2 0.19,0.2 0.33,0.2 h 5.99 z"
-             id="equation_01_03" />
-        </defs>
-        <g
-           id="equation_01_g">
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="77"
-             xlink:href="#equation_01_00"
-             y="63"
-             id="use3220" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="81.902802"
-             xlink:href="#equation_01_01"
-             y="64.5"
-             id="use3222" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="89.166702"
-             xlink:href="#equation_01_03"
-             y="63"
-             id="use3224" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="99.722198"
-             xlink:href="#equation_01_02"
-             y="63"
-             id="use3226" />
-        </g>
-      </g>
-      <g
-         transform="translate(0,40.714286)"
-         title="$y_{k+1}=y_k + x_{k+1}$"
-         style="fill:#000000"
-         id="equation_02">
-        <defs
-           id="defs3313">
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_00"
-             d="M 3.34,-3.02 C 3.4,-3.28 3.63,-4.2 4.33,-4.2 c 0.05,0 0.29,0 0.5,0.13 -0.28,0.05 -0.48,0.3 -0.48,0.54 0,0.16 0.11,0.35 0.38,0.35 0.22,0 0.54,-0.18 0.54,-0.58 0,-0.52 -0.59,-0.66 -0.93,-0.66 -0.58,0 -0.93,0.53 -1.05,0.76 -0.25,-0.66 -0.79,-0.76 -1.08,-0.76 -1.04,0 -1.61,1.29 -1.61,1.54 0,0.1 0.1,0.1 0.12,0.1 0.08,0 0.11,-0.02 0.13,-0.11 0.34,-1.06 1,-1.31 1.34,-1.31 0.19,0 0.54,0.09 0.54,0.67 0,0.31 -0.17,0.98 -0.54,2.38 -0.16,0.62 -0.51,1.04 -0.95,1.04 -0.06,0 -0.29,0 -0.5,-0.13 0.25,-0.05 0.47,-0.26 0.47,-0.54 0,-0.27 -0.22,-0.35 -0.37,-0.35 -0.3,0 -0.55,0.26 -0.55,0.58 0,0.46 0.5,0.66 0.94,0.66 0.66,0 1.02,-0.7 1.05,-0.76 0.12,0.37 0.48,0.76 1.08,0.76 1.03,0 1.6,-1.29 1.6,-1.54 0,-0.1 -0.09,-0.1 -0.12,-0.1 -0.09,0 -0.11,0.04 -0.13,0.11 -0.33,1.07 -1.01,1.31 -1.33,1.31 -0.39,0 -0.55,-0.32 -0.55,-0.66 0,-0.22 0.06,-0.44 0.17,-0.88 l 0.34,-1.37 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_01"
-             d="M 4.86,-3.81 C 4.9,-3.95 4.9,-3.97 4.9,-4.04 c 0,-0.18 -0.14,-0.27 -0.29,-0.27 -0.1,0 -0.26,0.06 -0.35,0.21 -0.02,0.05 -0.1,0.36 -0.14,0.54 -0.07,0.26 -0.14,0.53 -0.2,0.8 l -0.45,1.8 C 3.43,-0.81 3,-0.11 2.34,-0.11 c -0.51,0 -0.62,-0.44 -0.62,-0.81 0,-0.46 0.17,-1.08 0.51,-1.96 0.16,-0.41 0.2,-0.52 0.2,-0.72 0,-0.45 -0.32,-0.82 -0.82,-0.82 -0.95,0 -1.32,1.45 -1.32,1.54 0,0.1 0.1,0.1 0.12,0.1 0.1,0 0.11,-0.02 0.16,-0.18 0.27,-0.94 0.67,-1.24 1.01,-1.24 0.08,0 0.25,0 0.25,0.32 0,0.25 -0.1,0.51 -0.17,0.7 -0.4,1.06 -0.58,1.63 -0.58,2.1 0,0.89 0.63,1.19 1.22,1.19 0.39,0 0.73,-0.17 1.01,-0.45 C 3.18,0.18 3.06,0.67 2.66,1.2 2.4,1.54 2.02,1.83 1.56,1.83 1.42,1.83 0.97,1.8 0.8,1.41 c 0.16,0 0.29,0 0.43,-0.12 C 1.33,1.2 1.43,1.07 1.43,0.88 1.43,0.57 1.16,0.53 1.06,0.53 0.83,0.53 0.5,0.69 0.5,1.18 c 0,0.5 0.44,0.87 1.06,0.87 1.03,0 2.06,-0.91 2.34,-2.04 l 0.96,-3.82 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_02"
-             d="m 2.191,-4.648 c 0.007,-0.014 0.028,-0.105 0.028,-0.112 0,-0.035 -0.028,-0.098 -0.112,-0.098 -0.14,0 -0.721,0.056 -0.896,0.07 -0.056,0.007 -0.154,0.014 -0.154,0.161 0,0.098 0.098,0.098 0.182,0.098 0.336,0 0.336,0.049 0.336,0.105 0,0.049 -0.014,0.091 -0.028,0.154 L 0.56,-0.308 c -0.035,0.126 -0.035,0.14 -0.035,0.154 0,0.105 0.084,0.224 0.238,0.224 0.189,0 0.28,-0.14 0.322,-0.294 0.014,-0.028 0.315,-1.26 0.343,-1.358 0.497,0.049 0.896,0.21 0.896,0.574 0,0.035 0,0.07 -0.014,0.14 -0.028,0.105 -0.028,0.14 -0.028,0.217 0,0.497 0.406,0.721 0.742,0.721 0.679,0 0.889,-1.064 0.889,-1.071 0,-0.091 -0.091,-0.091 -0.112,-0.091 -0.098,0 -0.105,0.035 -0.14,0.168 -0.084,0.301 -0.273,0.798 -0.616,0.798 -0.189,0 -0.245,-0.175 -0.245,-0.364 0,-0.119 0,-0.133 0.042,-0.315 0.007,-0.021 0.035,-0.14 0.035,-0.217 0,-0.623 -0.84,-0.721 -1.134,-0.742 0.203,-0.126 0.462,-0.357 0.581,-0.462 0.357,-0.336 0.707,-0.665 1.099,-0.665 0.084,0 0.175,0.021 0.231,0.091 -0.301,0.049 -0.364,0.287 -0.364,0.392 0,0.154 0.119,0.259 0.28,0.259 0.189,0 0.399,-0.154 0.399,-0.448 0,-0.231 -0.168,-0.49 -0.539,-0.49 -0.399,0 -0.763,0.287 -1.12,0.616 -0.294,0.28 -0.525,0.497 -0.812,0.616 l 0.693,-2.793 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_03"
-             d="m 3.241,-1.582 h 2.142 c 0.091,0 0.259,0 0.259,-0.168 0,-0.175 -0.161,-0.175 -0.259,-0.175 H 3.241 v -2.149 c 0,-0.091 0,-0.259 -0.168,-0.259 -0.175,0 -0.175,0.161 -0.175,0.259 v 2.149 H 0.749 c -0.091,0 -0.259,0 -0.259,0.168 0,0.175 0.161,0.175 0.259,0.175 h 2.149 v 2.149 c 0,0.091 0,0.259 0.168,0.259 0.175,0 0.175,-0.161 0.175,-0.259 v -2.149 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_04"
-             d="m 2.345,-4.452 c 0,-0.189 -0.014,-0.196 -0.21,-0.196 C 1.687,-4.207 1.05,-4.2 0.763,-4.2 v 0.252 c 0.168,0 0.63,0 1.015,-0.196 v 3.57 c 0,0.231 0,0.322 -0.7,0.322 H 0.812 V 0 c 0.126,-0.007 0.987,-0.028 1.246,-0.028 0.217,0 1.099,0.021 1.253,0.028 V -0.252 H 3.045 c -0.7,0 -0.7,-0.091 -0.7,-0.322 v -3.878 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_05"
-             d="m 4.09,-2.3 h 2.79 c 0.14,0 0.33,0 0.33,-0.2 0,-0.2 -0.19,-0.2 -0.33,-0.2 H 4.09 v -2.8 c 0,-0.14 0,-0.33 -0.2,-0.33 -0.2,0 -0.2,0.19 -0.2,0.33 v 2.8 h -2.8 c -0.14,0 -0.33,0 -0.33,0.2 0,0.2 0.19,0.2 0.33,0.2 h 2.8 v 2.8 c 0,0.14 0,0.33 0.2,0.33 0.2,0 0.2,-0.19 0.2,-0.33 v -2.8 z" />
-          <path
-             inkscape:connector-curvature="0"
-             id="equation_02_06"
-             d="m 6.87,-3.27 c 0.15,0 0.34,0 0.34,-0.2 0,-0.2 -0.19,-0.2 -0.33,-0.2 H 0.89 c -0.14,0 -0.33,0 -0.33,0.2 0,0.2 0.19,0.2 0.34,0.2 h 5.97 z m 0.01,1.94 c 0.14,0 0.33,0 0.33,-0.2 0,-0.2 -0.19,-0.2 -0.34,-0.2 H 0.9 c -0.15,0 -0.34,0 -0.34,0.2 0,0.2 0.19,0.2 0.33,0.2 h 5.99 z" />
-        </defs>
-        <g
-           id="equation_02_g">
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3323"
-             y="63"
-             xlink:href="#equation_02_01"
-             x="77" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3325"
-             y="64.5"
-             xlink:href="#equation_02_02"
-             x="81.902802" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3327"
-             y="64.5"
-             xlink:href="#equation_02_03"
-             x="86.322998" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3329"
-             y="64.5"
-             xlink:href="#equation_02_04"
-             x="92.461899" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3331"
-             y="63"
-             xlink:href="#equation_02_06"
-             x="99.7257" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3333"
-             y="63"
-             xlink:href="#equation_02_01"
-             x="110.281" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3335"
-             y="64.5"
-             xlink:href="#equation_02_02"
-             x="115.184" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3337"
-             y="63"
-             xlink:href="#equation_02_05"
-             x="122.326" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3339"
-             y="63"
-             xlink:href="#equation_02_00"
-             x="132.326" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3341"
-             y="64.5"
-             xlink:href="#equation_02_02"
-             x="138.04201" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3343"
-             y="64.5"
-             xlink:href="#equation_02_03"
-             x="142.46201" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             id="use3345"
-             y="64.5"
-             xlink:href="#equation_02_04"
-             x="148.601" />
-        </g>
-      </g>
-      <g
-         transform="translate(0,30.535714)"
-         id="equation_03"
-         style="fill:#000000"
-         title="$x_{k+1}=10x_k$">
-        <defs
-           id="defs3476">
-          <path
-             inkscape:connector-curvature="0"
-             d="M 3.34,-3.02 C 3.4,-3.28 3.63,-4.2 4.33,-4.2 c 0.05,0 0.29,0 0.5,0.13 -0.28,0.05 -0.48,0.3 -0.48,0.54 0,0.16 0.11,0.35 0.38,0.35 0.22,0 0.54,-0.18 0.54,-0.58 0,-0.52 -0.59,-0.66 -0.93,-0.66 -0.58,0 -0.93,0.53 -1.05,0.76 -0.25,-0.66 -0.79,-0.76 -1.08,-0.76 -1.04,0 -1.61,1.29 -1.61,1.54 0,0.1 0.1,0.1 0.12,0.1 0.08,0 0.11,-0.02 0.13,-0.11 0.34,-1.06 1,-1.31 1.34,-1.31 0.19,0 0.54,0.09 0.54,0.67 0,0.31 -0.17,0.98 -0.54,2.38 -0.16,0.62 -0.51,1.04 -0.95,1.04 -0.06,0 -0.29,0 -0.5,-0.13 0.25,-0.05 0.47,-0.26 0.47,-0.54 0,-0.27 -0.22,-0.35 -0.37,-0.35 -0.3,0 -0.55,0.26 -0.55,0.58 0,0.46 0.5,0.66 0.94,0.66 0.66,0 1.02,-0.7 1.05,-0.76 0.12,0.37 0.48,0.76 1.08,0.76 1.03,0 1.6,-1.29 1.6,-1.54 0,-0.1 -0.09,-0.1 -0.12,-0.1 -0.09,0 -0.11,0.04 -0.13,0.11 -0.33,1.07 -1.01,1.31 -1.33,1.31 -0.39,0 -0.55,-0.32 -0.55,-0.66 0,-0.22 0.06,-0.44 0.17,-0.88 l 0.34,-1.37 z"
-             id="equation_03_00" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 2.191,-4.648 c 0.007,-0.014 0.028,-0.105 0.028,-0.112 0,-0.035 -0.028,-0.098 -0.112,-0.098 -0.14,0 -0.721,0.056 -0.896,0.07 -0.056,0.007 -0.154,0.014 -0.154,0.161 0,0.098 0.098,0.098 0.182,0.098 0.336,0 0.336,0.049 0.336,0.105 0,0.049 -0.014,0.091 -0.028,0.154 L 0.56,-0.308 c -0.035,0.126 -0.035,0.14 -0.035,0.154 0,0.105 0.084,0.224 0.238,0.224 0.189,0 0.28,-0.14 0.322,-0.294 0.014,-0.028 0.315,-1.26 0.343,-1.358 0.497,0.049 0.896,0.21 0.896,0.574 0,0.035 0,0.07 -0.014,0.14 -0.028,0.105 -0.028,0.14 -0.028,0.217 0,0.497 0.406,0.721 0.742,0.721 0.679,0 0.889,-1.064 0.889,-1.071 0,-0.091 -0.091,-0.091 -0.112,-0.091 -0.098,0 -0.105,0.035 -0.14,0.168 -0.084,0.301 -0.273,0.798 -0.616,0.798 -0.189,0 -0.245,-0.175 -0.245,-0.364 0,-0.119 0,-0.133 0.042,-0.315 0.007,-0.021 0.035,-0.14 0.035,-0.217 0,-0.623 -0.84,-0.721 -1.134,-0.742 0.203,-0.126 0.462,-0.357 0.581,-0.462 0.357,-0.336 0.707,-0.665 1.099,-0.665 0.084,0 0.175,0.021 0.231,0.091 -0.301,0.049 -0.364,0.287 -0.364,0.392 0,0.154 0.119,0.259 0.28,0.259 0.189,0 0.399,-0.154 0.399,-0.448 0,-0.231 -0.168,-0.49 -0.539,-0.49 -0.399,0 -0.763,0.287 -1.12,0.616 -0.294,0.28 -0.525,0.497 -0.812,0.616 l 0.693,-2.793 z"
-             id="equation_03_01" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 3.241,-1.582 h 2.142 c 0.091,0 0.259,0 0.259,-0.168 0,-0.175 -0.161,-0.175 -0.259,-0.175 H 3.241 v -2.149 c 0,-0.091 0,-0.259 -0.168,-0.259 -0.175,0 -0.175,0.161 -0.175,0.259 v 2.149 H 0.749 c -0.091,0 -0.259,0 -0.259,0.168 0,0.175 0.161,0.175 0.259,0.175 h 2.149 v 2.149 c 0,0.091 0,0.259 0.168,0.259 0.175,0 0.175,-0.161 0.175,-0.259 v -2.149 z"
-             id="equation_03_02" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 2.345,-4.452 c 0,-0.189 -0.014,-0.196 -0.21,-0.196 C 1.687,-4.207 1.05,-4.2 0.763,-4.2 v 0.252 c 0.168,0 0.63,0 1.015,-0.196 v 3.57 c 0,0.231 0,0.322 -0.7,0.322 H 0.812 V 0 c 0.126,-0.007 0.987,-0.028 1.246,-0.028 0.217,0 1.099,0.021 1.253,0.028 V -0.252 H 3.045 c -0.7,0 -0.7,-0.091 -0.7,-0.322 v -3.878 z"
-             id="equation_03_03" />
-          <path
-             inkscape:connector-curvature="0"
-             d="M 4.6,-3.2 C 4.6,-4 4.55,-4.8 4.2,-5.54 3.74,-6.5 2.92,-6.66 2.5,-6.66 1.9,-6.66 1.17,-6.4 0.76,-5.47 0.44,-4.78 0.39,-4 0.39,-3.2 c 0,0.75 0.04,1.65 0.45,2.41 C 1.27,0.02 2,0.22 2.49,0.22 3.03,0.22 3.79,0.01 4.23,-0.94 4.55,-1.63 4.6,-2.41 4.6,-3.2 z M 2.49,0 C 2.1,0 1.51,-0.25 1.33,-1.21 1.22,-1.81 1.22,-2.73 1.22,-3.32 c 0,-0.64 0,-1.3 0.08,-1.84 0.19,-1.19 0.94,-1.28 1.19,-1.28 0.33,0 0.99,0.18 1.18,1.17 0.1,0.56 0.1,1.32 0.1,1.95 0,0.75 0,1.43 -0.11,2.07 C 3.51,-0.3 2.94,0 2.49,0 z"
-             id="equation_03_04" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 2.94,-6.4 c 0,-0.24 0,-0.26 -0.23,-0.26 -0.62,0.64 -1.5,0.64 -1.82,0.64 v 0.31 c 0.2,0 0.79,0 1.31,-0.26 v 5.18 c 0,0.36 -0.03,0.48 -0.93,0.48 H 0.95 V 0 c 0.35,-0.03 1.22,-0.03 1.62,-0.03 0.4,0 1.27,0 1.62,0.03 V -0.31 H 3.87 c -0.9,0 -0.93,-0.11 -0.93,-0.48 V -6.4 z"
-             id="equation_03_05" />
-          <path
-             inkscape:connector-curvature="0"
-             d="m 6.87,-3.27 c 0.15,0 0.34,0 0.34,-0.2 0,-0.2 -0.19,-0.2 -0.33,-0.2 H 0.89 c -0.14,0 -0.33,0 -0.33,0.2 0,0.2 0.19,0.2 0.34,0.2 h 5.97 z m 0.01,1.94 c 0.14,0 0.33,0 0.33,-0.2 0,-0.2 -0.19,-0.2 -0.34,-0.2 H 0.9 c -0.15,0 -0.34,0 -0.34,0.2 0,0.2 0.19,0.2 0.33,0.2 h 5.99 z"
-             id="equation_03_06" />
-        </defs>
-        <g
-           id="equation_03_g">
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="77"
-             xlink:href="#equation_03_00"
-             y="63"
-             id="use3486" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="82.715302"
-             xlink:href="#equation_03_01"
-             y="64.5"
-             id="use3488" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="87.135498"
-             xlink:href="#equation_03_02"
-             y="64.5"
-             id="use3490" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="93.274399"
-             xlink:href="#equation_03_03"
-             y="64.5"
-             id="use3492" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="100.538"
-             xlink:href="#equation_03_06"
-             y="63"
-             id="use3494" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="111.094"
-             xlink:href="#equation_03_05"
-             y="63"
-             id="use3496" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="116.094"
-             xlink:href="#equation_03_04"
-             y="63"
-             id="use3498" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="121.094"
-             xlink:href="#equation_03_00"
-             y="63"
-             id="use3500" />
-          <use
-             height="1052.3622"
-             width="744.09448"
-             x="126.809"
-             xlink:href="#equation_03_01"
-             y="64.5"
-             id="use3502" />
-        </g>
-      </g>
-    </g>
+         style="font-family:Helvetica;-inkscape-font-specification:Helvetica"
+         y="840.32349"
+         x="364.04395"
+         id="tspan4856"
+         sodipodi:role="line">Process 2</tspan></text>
   </g>
 </svg>
