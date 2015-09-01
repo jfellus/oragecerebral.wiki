@@ -18,20 +18,26 @@ This implies the following
 
 ###### QUESTION 1 : Are modules functions or processes ?
 
-We define two module categories : 
+A classical program can be represented by a call graph where modules are functions and links represent data pushed on the stack. In this classical framework, modules are nested structures, namely, each function is itself defined by a call graph of functions. 
 
-1. Functions : they just map some inputs to some outputs. Example : Summing two signals is a function.
-2. Processes : they are special functions that add a notion of time. Example : A 10Hz clock is a process. 
 
-Unlike processes, functions don't have there own "life", that is, they are only triggered by incoming signals, whereas process can spontaneously trigger signals (this requires scheduling rule, _e.g._, 10Hz). 
+# *Definition 1* : A *function* is simply a mapping of some input to some output with fixed number and type (prototypes). 
 
-Clearly, a function will only be executed if it is connected to a input process, eventually through other functions. 
+Leaf modules are restricted to the instruction set of the machine (usually a very limited set of atomic operations). Instruction sets are rigorously designed to respect Turing completeness, that is, any decidable problem can be solved by some program solely made of these instructions. 
+Programs are executed by propagating data through the graph in a sequential breadth-first manner. This requires any entry point that triggers the first function call (`main()`). _Sensu stricto_, programs doesn't encompass concurrency, parallelism and asynchronous relationships between functions. 
 
-When a system contains a single process, it behaves exactly as a standard program in any procedural language.
-When a system contains several connected components each having exactly one process, we have a multi-process system where processes are independant.
-In the general case, 
+The imperative notion of "function" is in contrast with the mathematical concept of "function" that doesn't define a specific scheduling : we only known that computing the outputs requires the inputs to be already defined. In a mathematical functional graph, links thus carry *dependency* relations, which is far more general than *dataflow* relations. The notion of "process" is thus perfectly separated from the notion of "function", because processes define a specific temporal organisation of several functions. 
 
-Processes and simple functions must be formally distinguished in the system design.
+# Definition 2 : A process defines a temporal organisation of several functions.
+
+In a imperative program, programming conventions implicitly merge these two notions into a "computable" form that can be handled by a Turing machine (see Example 1).
+Because functional dependencies and temporal organisation are deeply intertwined in these procedural languages, designing a multi-process system with many concurrent parts with asynchronous relations is a tedious (if not impossible) task.
+
+We can thus see the stronger power of the well-separated notions of "function" and "process" in a mathematical framework. Still, not all mathematical functions are "computable", others are "intractable". To be realizable in a contemporary processor, a function must be transformed into a call graph of atomic processor instructions (an algorithm). Moreover, there is no notion of computation time (or cost) for mathematical functions. It is always assumed that a function is instantaneously computed and is thus time-agnostic. This has a very strong consequence in terms of modeling. 
+
+In a mathematical world, we don't have any problem if we define a function that depends on two distinct (and asynchronous) processes (see Example 2).
+
+
 
 
 
