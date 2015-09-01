@@ -6,7 +6,7 @@ Critical features include, but are not limited to :
 | * Real-time data processing flow | * Multimodality |
 | * Concurrent processes with synchronous/asynchronous data exchanges  | * Heterogeneous hardware architecture (controllers, CPU, GPU, FPGA, sensors, motors, ...) |
 | * Sensorimotor loops | * Many levels of design and coding (mechanics, electronics, kernel, drivers, libraries, simulation, behaviors, dynamic system, interaction with environment). |
-| * Non-stationary learning |
+| * Non-stationary learning | |
 
 Practionners in robotics and related fields are not always (or always not) good at coding. 
 Many other theoretical and technical skills are involved, such as : 
