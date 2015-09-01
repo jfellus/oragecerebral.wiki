@@ -4,7 +4,9 @@ The four above-described pillars (modeling paradigm, descriptive formalism, impl
 
 ## Modeling paradigm
 
-A robot is not simply a program, nor a jointed body. It has to be taken and designed as a hybrid system. Hybrid systems are particularly awkward to design : the specific expressivity of the modeling paradigm largely determines the actual behavior of the designed system. This is why adopting a common modeling paradigm is so hard and crucial to collectively design coherent complex systems. Most modeling paradigms are restricted to a single organisation. The dramatic consequence is that research is not reproducible unless models are translated from one paradigm to another. Unfortunately, behaviors are not invariant to model translation. This is why a system is so different from a program.
+A robot is not simply a program, nor a jointed body. It has to be taken and designed as a hybrid system. Hybrid systems are particularly awkward to design : the specific expressivity of the modeling paradigm largely determines the actual behavior of the designed system. This is why adopting a common modeling paradigm is so hard and crucial to collectively design coherent complex systems. 
+
+Most modeling paradigms are restricted to the scope of a single organisation. The dramatic consequence is that research is not reproducible unless models are translated from one paradigm to another. Unfortunately, behaviors are not invariant to model translation. This is why a system is so different from a program.
 
 Here is an attempt to define such a modeling paradigm, based on what we'd commonly agree upon : 
 
