@@ -74,13 +74,13 @@ Two process can communicate through asynchronous links.
 
 
 
-> * Procedural link 
+> * **Procedural link** : 
 >      Sequential breadth-first compilation (PGCC)
 >      Fully optimized (via GCC : vectorisation, derecursion, register variables, template simplifications ...)
-> * Asynchronous link
+> * **Asynchronous link** :
 >      Independent processes with shared memory segments 
 >      Double/Triple buffering
-> * Synchronous link
+> * **Synchronous link** : 
 >      Distinct processes with FIFO clock synchronisation and shared memory segments
 
 
