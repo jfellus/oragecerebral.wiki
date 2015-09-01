@@ -8,7 +8,7 @@ A robot is not simply a program, nor a jointed body. It has to be taken and desi
 
 Here is an attempt to define such a modeling paradigm, based on what we'd commonly agree upon : 
 
-### RULE 1 : An autonomous robotic system can be fully and accurately described by a graph.
+##### RULE 1 : An autonomous robotic system can be fully and accurately described by a graph.
 A robotic system is then exhaustively described as a couple `(M,L)` where `M` is a set of modules and `L` a set of links. Modules and links can have various properties (type, name, parameters, data, ...).
 This implies the following 
 * A system can be exactly synthesized from its graph transcription
@@ -16,7 +16,7 @@ This implies the following
 * A system can be completely saved and reloaded as a file from its graph representation.
 
 
-### QUESTION 1 : Are modules functions or processes ?
+##### QUESTION 1 : Are modules functions or processes ?
 
 ANSWER : We define two module categories : 
 1. Functions : they just map some inputs to some outputs. Example : Summing two signals is a function.
