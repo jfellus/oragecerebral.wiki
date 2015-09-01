@@ -24,7 +24,7 @@ A classical program can be represented by a call graph where modules are functio
 > *Definition 1* : A *function* is a mapping of some inputs to some outputs with fixed IO number and types (prototype). 
 
 Leaf modules are restricted to the instruction set of the machine (usually a very limited set of atomic operations). Instruction sets are rigorously designed to respect Turing completeness, that is, any decidable problem can be solved by some program solely made of these instructions. 
-Programs are executed by propagating data through the graph in a sequential breadth-first manner. This requires any entry point that triggers the first function call (`main()`). _Sensu stricto_, programs doesn't encompass concurrency, parallelism and asynchronous relationships between functions. 
+Programs are executed by propagating data through the graph in a sequential breadth-first manner. This requires any entry point that triggers the first function call (`main()`). _Sensu stricto_, programs doesn't encompass concurrency, parallelism and asynchronous relationships between functions. Dedicated primitive must be externally provided by Operating Systems to allow multi processes to run (`fork`,`pthread_create`,_etc_ are not just functions !)
 
 The imperative notion of "function" is in contrast with the mathematical concept of "function" that doesn't define a specific scheduling : we only known that computing the outputs requires the inputs to be already defined. In a mathematical functional graph, links thus carry *dependency* relations, which is far more general than *dataflow* relations. The notion of "process" is thus perfectly separated from the notion of "function", because processes define a specific temporal organisation of several functions. 
 
