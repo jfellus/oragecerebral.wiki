@@ -19,6 +19,7 @@ This implies the following
 ###### QUESTION 1 : Are modules functions or processes ?
 
 ANSWER : We define two module categories : 
+
 1. Functions : they just map some inputs to some outputs. Example : Summing two signals is a function.
 2. Processes : they extend functions by adding a notion of time. Example : A 10Hz clock is a process. 
 
