@@ -21,7 +21,7 @@ This implies the following
 A classical program can be represented by a call graph where modules are functions and links represent data pushed on the stack. In this classical framework, modules are nested structures, namely, each function is itself defined by a call graph of functions. 
 
 
-. *Definition 1* : A *function* is simply a mapping of some input to some output with fixed number and type (prototypes). 
+> *Definition 1* : A *function* is simply a mapping of some input to some output with fixed number and type (prototypes). 
 
 Leaf modules are restricted to the instruction set of the machine (usually a very limited set of atomic operations). Instruction sets are rigorously designed to respect Turing completeness, that is, any decidable problem can be solved by some program solely made of these instructions. 
 Programs are executed by propagating data through the graph in a sequential breadth-first manner. This requires any entry point that triggers the first function call (`main()`). _Sensu stricto_, programs doesn't encompass concurrency, parallelism and asynchronous relationships between functions. 
