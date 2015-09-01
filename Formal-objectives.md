@@ -69,6 +69,11 @@ Two independent processes.
 ![](singleprocess.jpg)
 Adding a synchronous link turns these two processes into a single one.
 
+![](async.jpg)
+Two process can communicate through asynchronous links.
+
+
+
 #### Integrated development environment (IDE)
 
 
