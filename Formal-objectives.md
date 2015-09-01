@@ -21,11 +21,17 @@ This implies the following
 We define two module categories : 
 
 1. Functions : they just map some inputs to some outputs. Example : Summing two signals is a function.
-2. Processes : they extend functions by adding a notion of time. Example : A 10Hz clock is a process. 
+2. Processes : they are special functions that add a notion of time. Example : A 10Hz clock is a process. 
 
 Unlike processes, functions don't have there own "life", that is, they are only triggered by incoming signals, whereas process can spontaneously trigger signals (this requires scheduling rule, _e.g._, 10Hz). 
 
+Clearly, a function will only be executed if it is connected to a input process, eventually through other functions. 
 
+When a system contains a single process, it behaves exactly as a standard program in any procedural language.
+When a system contains several connected components each having exactly one process, we have a multi-process system where processes are independant.
+In the general case, 
+
+Processes and simple functions must be formally distinguished in the system design.
 
 
 
