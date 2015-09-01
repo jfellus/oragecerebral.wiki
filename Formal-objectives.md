@@ -66,7 +66,8 @@ This stated,
 ![](inprocess.jpg)
 Two independent processes.
 
-
+![](singleprocess.jpg)
+Adding a synchronous link turns these two processes into a single one.
 
 #### Integrated development environment (IDE)
 
