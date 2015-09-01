@@ -40,6 +40,7 @@ In a mathematical world, there is no problem if we define a function that depend
     - Or we can slowdown the input processes to allow the function to be always computed in time. In that case, the function's result is always equal to its mathematical definition, but the temporal organisation of the processes become dependent on a downstream function ! Formally, this would mean that the process timing law is then a function of the function, which results in a much more complicated mathematical model that is not equivalent at all to the initial graph.
 
 Both computational solutions are not mathematically correct. Consequently, we must deliberately choose a paradigm such that : 
+
 1. The mathematical strength of function/process separation is preserved.
 2. A system is never expressed in a purely mathematical form, otherwise its real computational behavior isn't well defined (because of the "computation takes time" curse). 
 3. Links express either functional (asynchronous) or temporal (synchronous) dependencies. Sequentiality and concurrency must both clearly appear when looking at the graph.
