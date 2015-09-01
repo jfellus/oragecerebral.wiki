@@ -48,8 +48,9 @@ Still, not all mathematical functions are "computable", others are "intractable"
 
 In a mathematical world, there is no problem if we define a function that depends on two distinct (and asynchronous) processes (see Example 2). Without any ambiguity, the function's output instantaneously changes when one or more inputs change. Unfortunately, in the real computational world, computing a function takes time : we then face a Cornelian dilemma : 
 
-* Either we try to compute the function as fast as we can, but if the inputs change at a faster rate than the computation timelapse, we may loose information. Therefore, the function's result is not always equal to its mathematical definition. We refer to this strategy as "asynchronous".
-* Or we can slowdown the input processes to allow the function to be always computed in time. In that case, the function's result is always equal to its mathematical definition, but the temporal organisation of the processes become dependent on a downstream function ! Formally, this would mean that the process timing law is then a function of the function, which results in a much more complicated mathematical model that is not equivalent at all to the initial graph.
+
+* *Asynchronous strategy* : Either we try to compute the function as fast as we can, but if the inputs change at a faster rate than the computation timelapse, we may loose information. Therefore, the function's result is not always equal to its mathematical definition. We refer to this strategy as "asynchronous".
+* *Synchronous strategy* : Or we can slowdown the input processes to allow the function to be always computed in time. In that case, the function's result is always equal to its mathematical definition, but the temporal organisation of the processes become dependent on a downstream function ! Formally, this would mean that the process timing law is then a function of the function, which results in a much more complicated mathematical model that is not equivalent at all to the initial graph. 
 
 Both computational solutions are not mathematically correct. Consequently, we must deliberately choose a paradigm such that : 
 
