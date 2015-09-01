@@ -39,7 +39,12 @@ In a imperative program, programming conventions implicitly merge these two noti
 
 Because functional dependencies and temporal organisation are deeply intertwined in these procedural languages, designing a multi-process system with many concurrent parts with asynchronous relations is a tedious (if not impossible) task.
 
-We can thus see the stronger power of the well-separated notions of "function" and "process" in a mathematical framework. Still, not all mathematical functions are "computable", others are "intractable". To be realizable in a contemporary processor, a function must be transformed into a call graph of atomic processor instructions (an algorithm). Moreover, there is no notion of computation time (or cost) for mathematical functions. It is always assumed that a function is instantaneously computed and is thus time-agnostic. This has a very strong consequence in terms of modeling. 
+We can thus see the stronger power of the well-separated notions of "function" and "process" in a mathematical framework. 
+
+
+####### The "computation takes time" dilemma 
+
+Still, not all mathematical functions are "computable", others are "intractable". To be realizable in a contemporary processor, a function must be transformed into a call graph of atomic processor instructions (an algorithm). However, there is no notion of computation time (or cost) for mathematical functions. It is always assumed that a function is instantaneously computed and is thus time-agnostic. This has a very strong consequence in terms of modeling. 
 
 In a mathematical world, there is no problem if we define a function that depends on two distinct (and asynchronous) processes (see Example 2). Without any ambiguity, the function's output instantaneously changes when one or more inputs change. Unfortunately, in the real computational world, computing a function takes time : we then face a Cornelian dilemma : 
 
