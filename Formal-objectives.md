@@ -46,26 +46,31 @@ We can thus see the stronger power of the well-separated notions of "function" a
 
 Still, not all mathematical functions are "computable", others are "intractable". To be realizable in a contemporary processor, a function must be transformed into a call graph of atomic processor instructions (an algorithm). However, there is no notion of computation time (or cost) for mathematical functions. It is always assumed that a function is instantaneously computed and is thus time-agnostic. This has a very strong consequence in terms of modeling. 
 
-In a mathematical world, there is no problem if we define a function that depends on two distinct (and asynchronous) processes (see Example 2). Without any ambiguity, the function's output instantaneously changes when one or more inputs change. Unfortunately, in the real computational world, computing a function takes time : we then face a Cornelian dilemma : 
+In a mathematical world, there is no problem if we define a function that depends on two distinct (and asynchronous) processes (see Example 2). Without any ambiguity, the function's output instantaneously changes when one or more inputs change. Unfortunately, in the real computational world, computing a function takes time ; we then face a Cornelian dilemma : 
 
 
-* *Asynchronous strategy* : Either we try to compute the function as fast as we can, but if the inputs change at a faster rate than the computation timelapse, we may loose information. Therefore, the function's result is not always equal to its mathematical definition. We refer to this strategy as "asynchronous".
-* *Synchronous strategy* : Or we can slowdown the input processes to allow the function to be always computed in time. In that case, the function's result is always equal to its mathematical definition, but the temporal organisation of the processes become dependent on a downstream function ! Formally, this would mean that the process timing law is then a function of the function, which results in a much more complicated mathematical model that is not equivalent at all to the initial graph. 
+* **Asynchronous strategy** : Either we try to compute the function as fast as we can, but if the inputs change at a faster rate than the computation timelapse, we may loose information. Therefore, the function's result is not always equal to its mathematical definition. We refer to this strategy as "asynchronous".
+* **Synchronous strategy** : Or we can slowdown the input processes to allow the function to be always computed in time. In that case, the function's result is always equal to its mathematical definition, but the temporal organisation of the processes become dependent on a downstream function ! Formally, this would mean that the process timing law is then a function of the function, which results in a much more complicated mathematical model that is not equivalent at all to the initial graph. 
 
 Both computational solutions are not mathematically correct. Consequently, we must deliberately choose a paradigm such that : 
 
 1. The mathematical strength of function/process separation is preserved.
-2. A system is never expressed in a purely mathematical form, otherwise its real computational behavior isn't well defined (because of the "computation takes time" curse). 
-3. Links express either functional (asynchronous) or temporal (synchronous) dependencies. Sequentiality and concurrency must both clearly appear when looking at the graph.
+2. A system is never expressed in a purely mathematical form, otherwise its real computational behavior isn't well defined (because of the "computation takes time" dilemma). 
+3. Links express either functionnal (asynchronous) or temporal (synchronous) dependencies. Sequentiality and concurrency must both clearly appear when looking at the graph.
 
 
 #### Typology
 
+This stated, 
+
+![](inprocess.jpg)
+Two independent processes.
 
 
 
+#### Integrated development environment (IDE)
 
-### QUESTION 2 : Are links relations or channels ?
+
 
 ## Descriptive formalism
 
