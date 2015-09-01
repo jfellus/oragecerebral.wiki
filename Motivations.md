@@ -33,6 +33,7 @@ In industrial areas, people are interested in robust behavior and strong stabili
 
 ## The virtous loop
 
+![the virtous loop](A.jpg)
 For this reason, we (A.Blanchard & J.Fellus) believe that academic research and robotics industry should maintain a permanent innovation network, so that : 
 
 1. Researchers propose novel models with strong theoretical foundations to the industry. This way, novelty is smoothly turned into innovative products and services.
