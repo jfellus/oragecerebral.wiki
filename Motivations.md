@@ -53,6 +53,26 @@ These are very general (and misty) motivations. Concretely, we claim that such a
 
 We consider that current tools sharing this aim are not satisfactory. 
 
+# Side motivations
+
+
+##### An Open environment
+
+We believe that such an design environment must be very easy to take in hand, even for an undergraduate student. Contributions from everyone should be valuable in some way, meaning that any volunteer should be able to contribute to the ecosystem from its limited knowledge scope (in, _e.g._, programming, system design, learning theory, signal processing). 
+
+We thus think that its place is in the public domain, as a free and open-source software toolset.
+
+Clearly, any environment satisfying all these constraints can be very useful for educationnal purposes (in classes, internships, self-teaching at home). 
+
+##### Transparency
+
+To favor opening, the design environment should meet the following requirements : 
+
+* It must be very intuitive 
+* Complexity levels must be naturally exposed progressively to the beginner. 
+* It is only a *design* environment. Any knowledge, data or application built through it should be understandable by non-users. 
+* Once synthesized, designed systems must be self-contained (*i.e.*, independent of the design environment). They only make use of 
+
 This wiki is thus the place for preliminary discussion of a brand new software toolset respecting these motivations. 
 Feel free to contribute to the debate !
 
